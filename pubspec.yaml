@@ -1,0 +1,36 @@
+name: rick_and_morty_characters
+description: ""
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter_bloc: ^9.1.1
+  bloc_concurrency: ^0.3.0
+  freezed_annotation: ^3.1.0
+  drift: 2.28.2
+  drift_flutter: ^0.2.7
+  path_provider: 2.1.5
+  path: 1.9.1
+  http: 1.5.0
+  shared_preferences: 2.5.3
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.8.0
+  freezed: 3.2.3
+  drift_dev: 2.28.3
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/logo.png
+
+
